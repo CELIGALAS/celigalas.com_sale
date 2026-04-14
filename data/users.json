@@ -1,0 +1,45 @@
+[
+    {
+        "id": 1,
+        "username": "Celichenli1",
+        "password": "Admin162534#",
+        "role": "站长",
+        "ai_trial_count": 0
+    },
+    {
+        "username": "Astrodust",
+        "password": "Szh123456",
+        "role": "Admin",
+        "ai_trial_count": 0
+    },
+    {
+        "username": "zqz",
+        "password": "zqzzqz",
+        "role": "Admin",
+        "ai_trial_count": 0
+    },
+    {
+        "username": "zqz_not_root",
+        "password": "zqzzqz",
+        "role": "users",
+        "ai_trial_count": 0
+    },
+    {
+        "username": "Astro_bot",
+        "password": "Szh123456",
+        "role": "users",
+        "ai_trial_count": 0
+    },
+    {
+        "username": "Admin",
+        "password": "Admin162534#",
+        "role": "Admin",
+        "ai_trial_count": 0
+    },
+    {
+        "username": "Yanyuchen_20131206",
+        "password": "123455",
+        "role": "users",
+        "ai_trial_count": 2
+    }
+]

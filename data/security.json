@@ -1,0 +1,8 @@
+{
+    "max_login_attempts": 5,
+    "lockout_duration": 15,
+    "password_min_length": 6,
+    "session_timeout": 30,
+    "ip_whitelist": "",
+    "enable_captcha": false
+}
